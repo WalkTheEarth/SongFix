@@ -1,0 +1,7 @@
+mutagen>=1.47
+numpy>=1.26
+requests>=2.31
+tkinterdnd2>=0.4
+
+# Optional: adds Shazam as another music ID source.
+# shazamio>=0.6

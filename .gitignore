@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+test-audio/
+.venv/
+build/
+dist/
+*.spec
+shot*.png
+*.log
+
+# Big build inputs, not kept in git
+installer/bin/
+*.exe
